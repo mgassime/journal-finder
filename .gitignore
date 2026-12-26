@@ -1,0 +1,13 @@
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.zip
+*.log
+.env*
+.DS_Store
+Thumbs.db
+node_modules/
+.vscode/
+__pycache__/
+*.ipynb_checkpoints/
