@@ -1,5 +1,9 @@
 # Journal Finder · Open Edition
 
+**[Open Journal Finder](https://journal-finder-open-mq.dampbongo16.chatgpt.site)** · [Open on GitHub Pages](https://mgassime.github.io/journal-finder/)
+
+Both links open the same public directory without sign-in. If one site times out, try the other.
+
 Browse **276,702 records** from OpenAlex, Crossref, DOAJ and the U.S. National Library of Medicine (NLM). Medicine opens by default. Select **All 276,702 records** to search across subjects, including records with missing classifications.
 
 The open directory retains every source identifier in the selected journal and title lists. A record can be a historical title or an entry whose publication type remains uncertain. The directory count should not be used as a count of active, unique journals.
